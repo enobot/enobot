@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./header.svg?v=3" alt="Tracy Tran. Engineering Ideas into Impact. Software Engineer, Founder, Lifelong Learner. tracythutran.com" width="100%">
+  <img src="./header.svg?v=4" alt="Tracy Tran. Engineering Ideas into Impact. Software Engineer, Founder, Lifelong Learner. tracythutran.com" width="100%">
 </p>
 
 ## Hi, I'm Tracy
