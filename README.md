@@ -4,7 +4,7 @@
 
 ## Hi, I'm Tracy
 
-I'm a software engineer at Melissa, the founder of RateMyForm, and a computer science student at Cal State Fullerton, graduating in May 2027. I like building software people actually use, then making it faster and harder to break.
+I'm a software engineer at Melissa, the founder of RateMyForm and FITTMM, and a computer science student at Cal State Fullerton, graduating in May 2027. I like building software people actually use, then making it faster and harder to break.
 
 - **At Melissa,** I build backend and database features in C#/.NET and SQL on a data-quality engineering team.
 - **At RateMyForm,** I lead a 5-person engineering team taking our senior capstone toward a real product. It gives people personalized feedback on their exercise form using computer vision.
@@ -15,7 +15,7 @@ I'm a software engineer at Melissa, the founder of RateMyForm, and a computer sc
 - **[Tracer](https://github.com/enobot/Tracer):** press a shortcut, drag over any part of your screen, and ask ChatGPT about it. A Windows app, released as v1.0.0.
 - **[Drawgorithms](https://github.com/enobot/Drawgorithm):** paste a coding problem and watch your code run step by step as an animation.
 - **[Shouldn't Wouldn't](https://github.com/enobot/ShouldntWouldnt):** a privacy-first Chrome extension that warns you before you type things like your SSN or card number into a risky form.
-- **[FITTMM](https://github.com/enobot/FITMM):** plan your training week, log every set and watch your volume climb. [Try it live](https://enobot.github.io/FITMM/).
+- **[FITTMM](https://github.com/enobot/FITMM):** a fitness app I founded and own. Plan your training week, log every set and watch your volume climb. [Try it live](https://enobot.github.io/FITMM/).
 - **[Merry Nails](https://github.com/enobot/merrynails):** the website for my mom's nail salon in Sherman Oaks. [Visit the site](https://merrynails.vercel.app).
 - **[tracythutran.com](https://github.com/enobot/Portfolio):** my interactive résumé, a cozy desk you can click around. [Visit it](https://www.tracythutran.com).
 
