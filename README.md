@@ -7,17 +7,22 @@
 I'm a software engineer at Melissa, the founder of RateMyForm and FITTMM, and a computer science student at Cal State Fullerton, graduating in May 2027. I like building software people actually use, then making it faster and harder to break.
 
 - **At Melissa,** I build backend and database features in C#/.NET and SQL on a data-quality engineering team.
-- **At RateMyForm,** I lead a 5-person engineering team taking our senior capstone toward a real product. It gives people personalized feedback on their exercise form using computer vision.
 - **Outside of work,** I build my own apps. I've also taught kids JavaScript and Python at Code Ninjas, and someday I want to teach computer science too.
 
 ## Things I've built
 
-- **[Tracer](https://github.com/enobot/Tracer):** press a shortcut, drag over any part of your screen, and ask ChatGPT about it. A Windows app, released as v1.0.0.
+- **[FITTMM](https://github.com/enobot/FITMM):** a fitness app I founded and own, on the web and Android. Plan your training week, log every set and watch your volume climb. [Try it live](https://enobot.github.io/FITMM/) · [Watch the demo](https://youtu.be/qnr3QiOUB7o)
+  <br><sub>React · FastAPI · MySQL · Kotlin and Java on Android · frontend, API, end-to-end and Android tests run in GitHub Actions</sub>
+- **[Tracer](https://github.com/enobot/Tracer):** press a shortcut, drag over any part of your screen, and ask ChatGPT about it. A Windows app, released as v1.0.0. [Download it](https://github.com/enobot/Tracer/releases/latest)
+  <br><sub>Electron · Node.js · Sign in with ChatGPT and the Responses API · 100+ automated tests on Windows CI</sub>
 - **[Drawgorithms](https://github.com/enobot/Drawgorithm):** paste a coding problem and watch your code run step by step as an animation.
+  <br><sub>TypeScript · React · real Python in the browser with Pyodide · Web Workers · 1,600+ tests, type checks and linting in CI</sub>
 - **[Shouldn't Wouldn't](https://github.com/enobot/ShouldntWouldnt):** a privacy-first Chrome extension that warns you before you type things like your SSN or card number into a risky form.
-- **[FITTMM](https://github.com/enobot/FITMM):** a fitness app I founded and own. Plan your training week, log every set and watch your volume climb. [Try it live](https://enobot.github.io/FITMM/).
-- **[Merry Nails](https://github.com/enobot/merrynails):** the website for my mom's nail salon in Sherman Oaks. [Visit the site](https://merrynails.vercel.app).
-- **[tracythutran.com](https://github.com/enobot/Portfolio):** my interactive résumé, a cozy desk you can click around. [Visit it](https://www.tracythutran.com).
+  <br><sub>TypeScript · Chrome Manifest V3 · no runtime dependencies · unit and real-browser Playwright tests in CI</sub>
+- **[Merry Nails](https://github.com/enobot/merrynails):** the website for my mom's nail salon in Sherman Oaks. [Visit the site](https://merrynails.vercel.app)
+  <br><sub>React · Vite · Tailwind CSS</sub>
+- **[tracythutran.com](https://github.com/enobot/Portfolio):** my interactive résumé, a cozy desk you can click around. [Visit it](https://www.tracythutran.com)
+  <br><sub>React · Vite · Motion</sub>
 
 ## What I work with
 
